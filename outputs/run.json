@@ -1,0 +1,677 @@
+{
+  "query": "What methods do automatic knowledge agents use to retrieve, verify, and synthesize academic literature, and what are their limitations?",
+  "semantic_scholar_query": "scholarly search scientific literature retrieval augmented generation",
+  "coverage_threshold": 0.8,
+  "evidence_needs": [
+    "Scholarly search and academic paper retrieval systems",
+    "Query understanding, query reformulation, and query expansion for scholarly search",
+    "Retrieval augmented generation over scientific or academic papers",
+    "Citation grounding, attribution, and evidence-based generation",
+    "Claim verification and factuality evaluation for literature synthesis",
+    "Limitations, failure modes, and evaluation challenges of academic knowledge agents"
+  ],
+  "baseline_top_k_coverage": 2,
+  "greedy_coverage": 5,
+  "papers": [
+    {
+      "paper_id": "23b872aab0658049801975c76a6f6904c03fb608",
+      "title": "Introducing ORKG ASK: An AI-Driven Scholarly Literature Search and Exploration System Taking a Neuro-Symbolic Approach",
+      "abstract": "As the volume of published scholarly literature continues to grow, finding relevant literature becomes increasingly difficult. With the rise of generative Artificial Intelligence (AI), and particularly Large Language Models (LLMs), new possibilities emerge to find and explore literature. We introduce ASK (Assistant for Scientific Knowledge), an AI-driven scholarly literature search and exploration system that follows a neuro-symbolic approach. ASK aims to provide active support to researchers in finding relevant scholarly literature by leveraging vector search, LLMs, and knowledge graphs. The system allows users to input research questions in natural language and retrieve relevant articles. ASK automatically extracts key information and generates answers to research questions using a Retrieval-Augmented Generation (RAG) approach. We present an evaluation of ASK, assessing the system's usability and usefulness. Findings indicate that the system is user-friendly and users are generally satisfied while using the system.",
+      "year": 2025,
+      "venue": "International Conference on Web Engineering",
+      "authors": [
+        "A. Oelen",
+        "M. Y. Jaradeh",
+        "Sören Auer"
+      ],
+      "citation_count": 1,
+      "url": "https://www.semanticscholar.org/paper/23b872aab0658049801975c76a6f6904c03fb608"
+    },
+    {
+      "paper_id": "dfc1741364597ccccbf319393eda74e628876167",
+      "title": "NANOGPT: A Query-Driven Large Language Model Retrieval-Augmented Generation System for Nanotechnology Research",
+      "abstract": "This paper presents the development and application of a Large Language Model Retrieval-Augmented Generation (LLM-RAG) system tailored for nanotechnology research. The system leverages the capabilities of a sophisticated language model to serve as an intelligent research assistant, enhancing the efficiency and comprehensiveness of literature reviews in the nanotechnology domain. Central to this LLM-RAG system is its advanced query backend retrieval mechanism, which integrates data from multiple reputable sources. The system retrieves relevant literature by utilizing Google Scholar's advanced search, and scraping open-access papers from Elsevier, Springer Nature, and ACS Publications. This multifaceted approach ensures a broad and diverse collection of up-to-date scholarly articles and papers. The proposed system demonstrates significant potential in aiding researchers by providing a streamlined, accurate, and exhaustive literature retrieval process, thereby accelerating research advancements in nanotechnology. The effectiveness of the LLM-RAG system is validated through rigorous testing, illustrating its capability to significantly reduce the time and effort required for comprehensive literature reviews, while maintaining high accuracy, query relevance and outperforming standard, publicly available LLMS.",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "authors": [
+        "Achuth Chandrasekhar",
+        "Omid Barati Farimani",
+        "Olabode Ajenifujah",
+        "Janghoon Ock",
+        "A. Farimani"
+      ],
+      "citation_count": 6,
+      "url": "https://www.semanticscholar.org/paper/dfc1741364597ccccbf319393eda74e628876167"
+    },
+    {
+      "paper_id": "db0530a6dc2d3c0fb66a7f597bc932af71518413",
+      "title": "HySemRAG: A Hybrid Semantic Retrieval-Augmented Generation Framework for Automated Literature Synthesis and Methodological Gap Analysis",
+      "abstract": "We present HySemRAG, a framework that combines Extract, Transform, Load (ETL) pipelines with Retrieval-Augmented Generation (RAG) to automate large-scale literature synthesis and identify methodological research gaps. The system addresses limitations in existing RAG architectures through a multi-layered approach: hybrid retrieval combining semantic search, keyword filtering, and knowledge graph traversal; an agentic self-correction framework with iterative quality assurance; and post-hoc citation verification ensuring complete traceability. Our implementation processes scholarly literature through eight integrated stages: multi-source metadata acquisition, asynchronous PDF retrieval, custom document layout analysis using modified Docling architecture, bibliographic management, LLM-based field extraction, topic modeling, semantic unification, and knowledge graph construction. The system creates dual data products - a Neo4j knowledge graph enabling complex relationship queries and Qdrant vector collections supporting semantic search - serving as foundational infrastructure for verifiable information synthesis. Evaluation across 643 observations from 60 testing sessions demonstrates structured field extraction achieving 35.1% higher semantic similarity scores (0.655 $\\pm$ 0.178) compared to PDF chunking approaches (0.485 $\\pm$ 0.204, p<0.000001). The agentic quality assurance mechanism achieves 68.3% single-pass success rates with 99.0% citation accuracy in validated responses. Applied to geospatial epidemiology literature on ozone exposure and cardiovascular disease, the system identifies methodological trends and research gaps, demonstrating broad applicability across scientific domains for accelerating evidence synthesis and discovery.",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "authors": [
+        "Alejandro Godinez"
+      ],
+      "citation_count": 2,
+      "url": "https://www.semanticscholar.org/paper/db0530a6dc2d3c0fb66a7f597bc932af71518413"
+    },
+    {
+      "paper_id": "615ac174673a078411063efcbfb5d9c7117dd9e4",
+      "title": "Enhancing medical AI with retrieval-augmented generation: A mini narrative review",
+      "abstract": "Retrieval-augmented generation (RAG) is a powerful technique in artificial intelligence (AI) and machine learning that enhances the capabilities of large language models (LLMs) by integrating external data sources, allowing for more accurate, contextually relevant responses. In medical applications, RAG has the potential to improve diagnostic accuracy, clinical decision support, and patient care. This narrative review explores the application of RAG across various medical domains, including guideline interpretation, diagnostic assistance, clinical trial eligibility screening, clinical information retrieval, and information extraction from scientific literature. Studies highlight the benefits of RAG in providing accurate, up-to-date information, improving clinical outcomes, and streamlining processes. Notable applications include GPT-4 models enhanced with RAG to interpret hepatologic guidelines, assist in differential diagnosis, and aid in clinical trial screening. Furthermore, RAG-based systems have demonstrated superior performance over traditional methods in tasks such as patient diagnosis, clinical decision-making, and medical information extraction. Despite its advantages, challenges remain, particularly in model evaluation, cost-efficiency, and reducing AI hallucinations. This review emphasizes the potential of RAG in advancing medical AI applications and advocates for further optimization of retrieval mechanisms, embedding models, and collaboration between AI researchers and healthcare professionals to maximize RAG's impact on medical practice.",
+      "year": 2025,
+      "venue": "Digital Health",
+      "authors": [
+        "O. K. Gargari",
+        "Gholamreza Habibi"
+      ],
+      "citation_count": 72,
+      "url": "https://www.semanticscholar.org/paper/615ac174673a078411063efcbfb5d9c7117dd9e4"
+    },
+    {
+      "paper_id": "98428ba7cc444b127ff5fa5244ce9390f0e1cf58",
+      "title": "Benchmarking Retrieval-Augmented Generation for Chemistry",
+      "abstract": "Retrieval-augmented generation (RAG) has emerged as a powerful framework for enhancing large language models (LLMs) with external knowledge, particularly in scientific domains that demand specialized and dynamic information. Despite its promise, the application of RAG in the chemistry domain remains underexplored, primarily due to the lack of high-quality, domain-specific corpora and well-curated evaluation benchmarks. In this work, we introduce ChemRAG-Bench, a comprehensive benchmark designed to systematically assess the effectiveness of RAG across a diverse set of chemistry-related tasks. The accompanying chemistry corpus integrates heterogeneous knowledge sources, including scientific literature, the PubChem database, PubMed abstracts, textbooks, and Wikipedia entries. In addition, we present ChemRAG-Toolkit, a modular and extensible RAG toolkit that supports five retrieval algorithms and eight LLMs. Using ChemRAG-Toolkit, we demonstrate that RAG yields a substantial performance gain -- achieving an average relative improvement of 17.4% over direct inference methods. We further conduct in-depth analyses on retriever architectures, corpus selection, and the number of retrieved passages, culminating in practical recommendations to guide future research and deployment of RAG systems in the chemistry domain. The code and data is available at https://chemrag.github.io.",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "authors": [
+        "Xianrui Zhong",
+        "Bowen Jin",
+        "Siru Ouyang",
+        "Yanzhen Shen",
+        "Qiao Jin",
+        "Yin Fang",
+        "Zhiyong Lu",
+        "Jiawei Han"
+      ],
+      "citation_count": 21,
+      "url": "https://www.semanticscholar.org/paper/98428ba7cc444b127ff5fa5244ce9390f0e1cf58"
+    },
+    {
+      "paper_id": "57b2b7c95c994e7856ba0cfd7203fa39b5a9f755",
+      "title": "Nanostructured Material Design via a Retrieval-Augmented Generation (RAG) Approach: Bridging Laboratory Practice and Scientific Literature",
+      "abstract": "The increasing complexity in designing nanostructured materials for electronics, biomedicine, and energy applications requires advanced computational methods to enhance research efficiency and minimize experimental costs. This study proposes an innovative agent-based retrieval-augmented generation (RAG) system integrated with large language models (LLMs) to automate the extraction and analysis of scientific information from extensive literature databases, specifically targeting nanostructured materials developed via two-photon polymerization (2PP). In addition to extracting and analyzing scientific data, our approach emphasizes understanding how these nanostructured materials interact with cells, which is crucial for controlling their application in biomedicine. The developed platform demonstrates robust semantic accuracy (cosine similarity: 0.82) and high overall task precision (0.81), significantly reducing the likelihood of misinformation by incorporating dynamic query refinement mechanisms. The intuitive, user-friendly interface facilitates quick access to relevant scientific data, thereby improving researchers' productivity and enabling more accurate experimental planning. Although the system exhibits certain limitations regarding domain-specific terminology coverage, further fine-tuning and specialized training are anticipated to enhance its performance and reliability for advanced scientific applications.",
+      "year": 2025,
+      "venue": "Journal of Chemical Information and Modeling",
+      "authors": [
+        "Nikita A. Krotkov",
+        "Dmitrii A. Sbytov",
+        "A. Chakhoyan",
+        "Polina I Kornienko",
+        "Anna A. Starikova",
+        "M. Stepanov",
+        "A. Piven",
+        "Timur A. Aliev",
+        "Tetiana Orlova",
+        "Mushegh Rafayelyan",
+        "Ekaterina V. Skorb"
+      ],
+      "citation_count": 3,
+      "url": "https://www.semanticscholar.org/paper/57b2b7c95c994e7856ba0cfd7203fa39b5a9f755"
+    },
+    {
+      "paper_id": "fc2d1f1e55f8e223616725930623b619562ef6ec",
+      "title": "Retrieval augmented generation for building datasets from scientific literature",
+      "abstract": "In this work, we show that employing retrieval augmented generation (RAG) with a large language model (LLM) enables us to extract accurate data from scientific literature and construct datasets. The rapid growth in publications necessitates the automation of extraction of structured data as it is crucial for training machine learning(ML) models. The pipeline developed is simple and can be adjusted accordingly with natural language as input. Quantization enables us to run LLMs on consumer hardware and remove the reliance on closed-source models. Both Llama3-8B and Gemma2-9B with RAG give structured output consistently and with high accuracy as compared to direct prompting. Using the newly developed protocol, we created a data set of metal hydrides for solid-state hydrogen storage from paper abstracts. The accuracy of the generated dataset was >88% in the cases tested. Further, we demonstrate that the generated dataset is ready-to-use for ML models by testing it with HYST to predict the H _{2}wt\\% at a given temperature. Thus, we demonstrate a pipeline to create datasets from scientific literature at minimal computational cost and high accuracy.",
+      "year": 2025,
+      "venue": "Journal of Physics: Materials",
+      "authors": [
+        "P. R. Maharana",
+        "Ashwini Verma",
+        "Kavita Joshi"
+      ],
+      "citation_count": 5,
+      "url": "https://www.semanticscholar.org/paper/fc2d1f1e55f8e223616725930623b619562ef6ec"
+    },
+    {
+      "paper_id": "369471846e4d19b260eea1e611438ead52be389d",
+      "title": "Bridging AI and Healthcare: A Scoping Review of Retrieval-Augmented Generation - Ethics, Bias, Transparency, Improvements, and Applications",
+      "abstract": "",
+      "year": 2025,
+      "venue": "medRxiv",
+      "authors": [
+        "M. P. David J. Bunnell",
+        "DHEd PA-C Mary J. Bondy",
+        "M. M. P. Lucy M. Fromtling",
+        "Mslis Emilie Ludeman",
+        "MD Krishnaj Gourab"
+      ],
+      "citation_count": 14,
+      "url": "https://www.semanticscholar.org/paper/369471846e4d19b260eea1e611438ead52be389d"
+    },
+    {
+      "paper_id": "10adc25911b059d5d4dceac9b7c4041481c943d3",
+      "title": "Improving Retrieval-Augmented Generation for Medical Literature: A Case Study on Pertussis Research",
+      "abstract": "Integrating knowledge from scientific literature is essential for advancing medical research, including drug discovery and pathological research. However, as the relevant sources span multiple fields—including molecular biology, bacteriology, and infectious diseases—and the number of scientific literatures in each field continues to increase every year, it has become increasingly difficult for researchers to comprehensively extract the knowledge they need. To address this challenge, we propose a retrieval system designed for retrieval-augmented generation (RAG) that supports effective knowledge integration from scientific literature. Our approach introduces a two-stage retrieval pipeline: an initial hard filtering step based on domain-specific keywords, and a hybrid search with a reranker as the second stage. As a case study, we constructed a pertussis-related dataset inspired by PubMedQA and evaluated our method under a multi-paper task setting, which better reflects the real-world challenges of scientific knowledge integration. Experimental results demonstrate that our method substantially outperforms existing approaches such as HyDE, RAG-Fusion, and a hybrid search, achieving improvements of 13.4 to 20.4 points in MAP@10. However, we also observed a decrease in MRR@10 compared with settings without hard filtering in the first stage of the retrieval pipeline, as relevant passages were sometimes entirely excluded from the top-10 results. These findings suggest that while our approach contributes to the overall effectiveness, the strength of hard filtering must be carefully calibrated to avoid excluding relevant passages. Furthermore, in the evaluation of the overall RAG pipeline, including downstream tasks, our approach consistently achieved the highest scores across multiple LLMs, including GPT-4.1, Claude Sonnet 4, and Gemini 2.5 Pro. This demonstrates that the improvements extend beyond retrieval, benefiting downstream inference tasks and showing robustness across different models.",
+      "year": 2025,
+      "venue": "2025 15th International Conference on Information & Communication Technology and System (ICTS)",
+      "authors": [
+        "Hiroki Takabatake",
+        "N. P. Martono",
+        "A. Kuwae",
+        "Toshihiko Iuchi",
+        "Hayato Ohwada"
+      ],
+      "citation_count": 0,
+      "url": "https://www.semanticscholar.org/paper/10adc25911b059d5d4dceac9b7c4041481c943d3"
+    },
+    {
+      "paper_id": "856b44835b3c93180f9b448a716923e00cf074fc",
+      "title": "Accelerating Causal Network Discovery of Alzheimer's Disease Biomarkers via Scientific Literature-Based Retrieval Augmented Generation",
+      "abstract": "The causal relationships between biomarkers are essential for disease diagnosis and medical treatment planning. For example, in Alzheimer's disease (AD), certain biomarkers can influence the presence or detectability of others. Mapping these causal links allows for early detection, precise disease staging, targeted treatments, and improved monitoring of disease progression. However, understanding these causal relationships is inherently complex. Constructing a comprehensive causal network of biomarkers typically requires significant effort from human experts, who must analyze thousands of research papers across decades. This process is time-consuming, prone to gaps in coverage, and inevitably shaped by human biases in interpreting the literature and prioritizing certain hypotheses over others. With the emerging powerful large language models (LLMs), we ask an important question: Can advanced LLMs help in discovering and structuring causal biomarker relationships from scientific literature? A particularly promising approach is retrieval-augmented generation (RAG), a framework that combines the retrieval capabilities of search engines with the generative reasoning abilities of LLMs. To explore this idea, we collected 200 AD-related research papers published over the past 25 years. Using RAG, we integrated these papers with an LLM to automatically extract AD biomarkers and generate hypotheses about their causal relationships. Because medical diagnosis is high-stakes, we complemented this process with uncertainty estimation, which evaluates the confidence of each predicted causal link. Furthermore, we systematically examined the faithfulness (whether the LLM's reasoning matched the retrieved evidence) and scientificness (whether the reasoning was consistent with biomedical knowledge and conventions) through both automated checks and expert human evaluations. Our findings show that RAG enhances the ability of LLMs to construct more accurate causal networks of AD biomarkers compared to using the LLM alone. By grounding generation in external literature, RAG reduces hallucinations and provides better evidence-based explanations. However, the overall performance of LLMs in identifying reliable causal relationships remains limited, especially for nuanced biomedical phenomena where statistical association does not imply causation. We hope this study will inspire further foundational research on AI-driven analysis of AD biomarkers and causal network discovery.",
+      "year": 2025,
+      "venue": "BigData Congress [Services Society]",
+      "authors": [
+        "Xiaofan Zhou",
+        "Liangjie Huang",
+        "P. Cheng",
+        "Wenpeng Yin",
+        "Rui Zhang",
+        "W. Hao",
+        "Lu Cheng"
+      ],
+      "citation_count": 1,
+      "url": "https://www.semanticscholar.org/paper/856b44835b3c93180f9b448a716923e00cf074fc"
+    },
+    {
+      "paper_id": "8d74b92d22b6160c53742554073624b196bebf10",
+      "title": "Retrieval Augmented Generation Approach for Developing Indonesian Local Wisdom Disaster Early Warning System",
+      "abstract": "Indonesia geographical location and diverse topography is highly vulnerable to natural disasters. Local wisdom, embedded in community traditions, oral histories, and cultural practices, contains valuable knowledge for disaster prediction and preparedness. However, this knowledge often remains undocumented, fragmented, and inaccessible for realtime application. This study proposes a Retrieval-Augmented Generation (RAG) framework to develop a disaster early warning system that integrates Indonesian local wisdom with advanced artificial intelligence (AI) techniques. RAG model combines a retrieval mechanism, which sources disaster-related knowledge from a local wisdom dataset, with a generative model to produce contextually relevant outputs. The system architecture comprises three core components: (1) extraction and semantic embedding of knowledge from scientific literature to form a local wisdom knowledge base, (2) a retrieval stage employing semantic search to identify local wisdom contexts, and (3) a generative AI module for response generation and Named Entity Recognition. The enables communities to input observations rooted in local wisdom, delivering outputs that include the observed object, belief origin, disaster indication, and recommended actions. Performance evaluation using BLEU Score, BERTScore, and human-centric evaluation demonstrates the system semantic accuracy and contextual relevance. This approach effectively bridges traditional knowledge with AI, fostering culturally adaptive, community-driven disaster preparedness and mitigation strategies in Indonesia.",
+      "year": 2025,
+      "venue": "International Conferences on Information Technologies and Electrical Engineering",
+      "authors": [
+        "L. Nugroho",
+        "Mutiara Auliya Khadija",
+        "M. S. M. Pakpahan",
+        "Ery Permana Yudha",
+        "Muhammad Firas Zahid",
+        "R. Azizah"
+      ],
+      "citation_count": 0,
+      "url": "https://www.semanticscholar.org/paper/8d74b92d22b6160c53742554073624b196bebf10"
+    },
+    {
+      "paper_id": "4e0f098c4fba50b85ad4ce142c4dbe9f97208d08",
+      "title": "HiPerRAG: High-Performance Retrieval Augmented Generation for Scientific Insights",
+      "abstract": "The volume of scientific literature is growing exponentially, leading to underutilized discoveries, duplicated efforts, and limited cross-disciplinary collaboration. Retrieval-Augmented Generation (RAG) offers a way to assist scientists by improving the factuality of Large Language Models (LLMs) in processing this influx of information. However, scaling RAG to handle millions of articles introduces significant challenges, including the high computational costs associated with parsing documents and embedding scientific knowledge, as well as the algorithmic complexity of aligning these representations with the nuanced semantics of scientific content. To address these issues, we introduce HiPerRAG, a RAG workflow powered by high performance computing (HPC) to index and retrieve knowledge from more than 3.6 million scientific articles. At its core are Oreo, a high-throughput model for multimodal document parsing, and ColTrast, a query-aware encoder fine-tuning algorithm that enhances retrieval accuracy by using contrastive learning and late-interaction techniques. HiPerRAG delivers robust performance on existing scientific question answering (Q/A) benchmarks and two new benchmarks introduced in this work, achieving 90% accuracy on SciQ and 76% on PubMedQA—outperforming both domain-specific models like PubMedGPT and commercial LLMs such as GPT-4. Scaling to thousands of GPUs on the Polaris, Sunspot, and Frontier supercomputers, HiPerRAG delivers million document-scale RAG workflows for unifying scientific knowledge and fostering interdisciplinary innovation.",
+      "year": 2025,
+      "venue": "Platform for Advanced Scientific Computing Conference",
+      "authors": [
+        "O. Gokdemir",
+        "Carlo Siebenschuh",
+        "Alexander Brace",
+        "Azton Wells",
+        "Brian Hsu",
+        "Kyle Hippe",
+        "Priyanka V. Setty",
+        "Aswathy Ajith",
+        "J. G. Pauloski",
+        "V. Sastry",
+        "Sam Foreman",
+        "Huihuo Zheng",
+        "Heng Ma",
+        "Bharati Kale",
+        "Nicholas Chia",
+        "Thomas Gibbs",
+        "M. Papka",
+        "Thomas S. Brettin",
+        "F. Alexander",
+        "Anima Anandkumar",
+        "Ian T. Foster",
+        "Rick L. Stevens",
+        "Venkat Vishwanath",
+        "Arvind Ramanathan"
+      ],
+      "citation_count": 15,
+      "url": "https://www.semanticscholar.org/paper/4e0f098c4fba50b85ad4ce142c4dbe9f97208d08"
+    },
+    {
+      "paper_id": "7434fa1e8a54f5d923eb0153276c5ac7c6e70e15",
+      "title": "Automating Bibliometric Analysis with Sentence Transformers and Retrieval-Augmented Generation (RAG): A Pilot Study in Semantic and Contextual Search for Customized Literature Characterization for High-Impact Urban Research",
+      "abstract": "Bibliometric analysis is essential for understanding research trends, scope, and impact in urban science, especially in high-impact journals, such Nature Portfolios. However, traditional methods, relying on keyword searches and basic NLP techniques, often fail to uncover valuable insights not explicitly stated in article titles or keywords. These approaches are unable to perform semantic searches and contextual understanding, limiting their effectiveness in classifying topics and characterizing studies. In this paper, we address these limitations by leveraging Generative AI models, specifically transformers and Retrieval-Augmented Generation (RAG), to automate and enhance bibliometric analysis. We developed a technical workflow that integrates a vector database, Sentence Transformers, a Gaussian Mixture Model (GMM), Retrieval Agent, and Large Language Models (LLMs) to enable contextual search, topic ranking, and characterization of research using customized prompt templates. A pilot study analyzing 223 urban science-related articles published in Nature Communications over the past decade highlights the effectiveness of our approach in generating insightful summary statistics on the quality, scope, and characteristics of papers in high-impact journals. This study introduces a new paradigm for enhancing bibliometric analysis and knowledge retrieval in urban research, positioning an AI agent as a powerful tool for advancing research evaluation and understanding.",
+      "year": 2024,
+      "venue": "UrbanAI@SIGSPATIAL",
+      "authors": [
+        "Haowen Xu",
+        "Xueping Li",
+        "Jose Tupayachi",
+        "Jianming Lian",
+        "O. Omitaomu"
+      ],
+      "citation_count": 13,
+      "url": "https://www.semanticscholar.org/paper/7434fa1e8a54f5d923eb0153276c5ac7c6e70e15"
+    },
+    {
+      "paper_id": "8c50f07da087d4de6402ca9ae60a650cca81b769",
+      "title": "Enhancing Scientific Literature Chatbots with Retrieval-Augmented Generation: A Performance Evaluation of Vector and Graph-Based Systems",
+      "abstract": "This paper investigates the enhancement of scientific literature chatbots through retrieval-augmented generation (RAG), with a focus on evaluating vector- and graph-based retrieval systems. The proposed chatbot leverages both structured (graph) and unstructured (vector) databases to access scientific articles and gray literature, enabling efficient triage of sources according to research objectives. To systematically assess performance, we examine two use-case scenarios: retrieval from a single uploaded document and retrieval from a large-scale corpus. Benchmark test sets were generated using a GPT model, with selected outputs annotated for evaluation. The comparative analysis emphasizes retrieval accuracy and response relevance, providing insight into the strengths and limitations of each approach. The findings demonstrate the potential of hybrid RAG systems to improve accessibility to scientific knowledge and to support evidence-based decision making.",
+      "year": 2026,
+      "venue": "arXiv.org",
+      "authors": [
+        "Hamideh Ghanadian",
+        "Amin Kamali",
+        "Mohammad Hossein Tekieh"
+      ],
+      "citation_count": 0,
+      "url": "https://www.semanticscholar.org/paper/8c50f07da087d4de6402ca9ae60a650cca81b769"
+    },
+    {
+      "paper_id": "b623d5da8d8b6246996b78d2a2775efc66056dbd",
+      "title": "The Role of Cloud-Based Vector Databases and Retrieval Augmented Generation (RAG) for Generative AI in Financial Markets Analysis",
+      "abstract": "This scholarly article examines the transformative role of cloud-based vector databases and Retrieval Augmented Generation in enhancing generative artificial intelligence for financial markets evaluation. The convergence of these technologies creates powerful systems that overcome the constraints of standalone large language models by grounding outputs in specific, relevant financial information. Vector databases such as Pinecone, Weaviate, and Milvus enable efficient storage and retrieval of high-dimensional embeddings representing complex financial data, while RAG frameworks significantly improve accuracy, reduce hallucinations, and maintain temporal relevance in rapidly changing markets. Applications span semantic search of financial documents, enhanced sentiment assessment of market news, automated report generation, and more reliable financial forecasting. The advantages include improved accuracy and reliability, greater scalability and computational efficiency, enhanced explainability essential for regulatory compliance, and superior adaptability to changing market conditions. Despite significant benefits, implementation requires addressing challenges related to data security, regulatory compliance, technical integration, knowledge management, and organizational change. Financial institutions following best practices can leverage these technologies to gain deeper market insights and make more informed strategic decisions in increasingly complex global markets.",
+      "year": 2025,
+      "venue": "World Journal of Advanced Engineering Technology and Sciences",
+      "authors": [
+        "Siva Prakash"
+      ],
+      "citation_count": 0,
+      "url": "https://www.semanticscholar.org/paper/b623d5da8d8b6246996b78d2a2775efc66056dbd"
+    },
+    {
+      "paper_id": "0351b31b73b19373caeef79d8a3fe7e0e2a724f1",
+      "title": "BioRAGent: A Retrieval-Augmented Generation System for Showcasing Generative Query Expansion and Domain-Specific Search for Scientific Q&A",
+      "abstract": "",
+      "year": 2025,
+      "venue": "European Conference on Information Retrieval",
+      "authors": [
+        "Samy Ateia",
+        "U. Kruschwitz"
+      ],
+      "citation_count": 1,
+      "url": "https://www.semanticscholar.org/paper/0351b31b73b19373caeef79d8a3fe7e0e2a724f1"
+    },
+    {
+      "paper_id": "062196b26160daa37aa4fe2fb0c97374343782b8",
+      "title": "Designing Prompts and Creating Cleaned Scientific Text for Retrieval Augmented Generation for More Precise Responses from Generative Large Language Models",
+      "abstract": "This paper presents a comprehensive methodology for extracting and processing data from the scientific literature to improve the performance of generative language models in the case of the application of Retrieval Augmented Generation. We show how a knowledge-based system can be created to extract information from scientific literature using generative language models. The methodology involves a two-phase approach, utilizing the GROBID PDF processing system for initial data extraction, followed by refinement through a custom text-cleaning module. The processed data is formatted into JSON for integration into a semantic search engine, facilitating efficient searching and retrieval. Additionally, the setup of prompts and management of generative language models are meticulously detailed to optimize response quality. Evaluation of response performance using metrics such as BLEU, ROUGE, METEOR, and cosine similarity demonstrates the efficiency of the proposed methodology. As a result, the efficiency of generative language models using data embedded and cleaned in our knowledge-based system improves by 9 % in terms of cosine similarity and by 27 %, 6%, and 2% in the case of BLEU, ROUGE, METEOR scores, in contrast to the direct usage of the data extracted by GROBID. Overall, this work showcases the methodology's effectiveness in improving the quality of responses generated by language models and lays the groundwork for further advancements in natural language processing and semantic search systems within the scientific literature domain.",
+      "year": 2024,
+      "venue": "2024 IEEE 3rd Conference on Information Technology and Data Science (CITDS)",
+      "authors": [
+        "Róbert Lakatos",
+        "Eszter Klára Urbán",
+        "Z. Szabo",
+        "János Pozsga",
+        "Eszter Csernai",
+        "András Hajdu"
+      ],
+      "citation_count": 1,
+      "url": "https://www.semanticscholar.org/paper/062196b26160daa37aa4fe2fb0c97374343782b8"
+    },
+    {
+      "paper_id": "52cbcb88d6d9fd40fb49be063905cd7c586d8c43",
+      "title": "Domain-Specific Retrieval for Retrieval-Augmented Generation: A Case Study on Pertussis Research (Student Abstract)",
+      "abstract": "Integrating knowledge from scientific literature is essential in biomedical research. However, the rapid growth of scientific literature makes staying up to date increasingly challenging. Retrieval-Augmented Generation (RAG) offers a promising framework, but its effectiveness in specialized biomedical domains remains unclear. In this work, we propose a two-stage retrieval pipeline for RAG, with a focus on Bordetella pertussis as a case study. Our method first applies hard filtering with synonym expansion to eliminate irrelevant passages, and then performs hybrid search, followed by reranking. We evaluate our approach using a dataset of 58 pertussis-related queries with automatic relevance judgments from multiple large language models (LLMs). Experimental results show that our pipeline improves MAP@10 by 13.4-20.4 points compared with existing methods and achieves the highest MRR@10. Furthermore, consistent improvements across different LLMs highlight the effectiveness of our approach.",
+      "year": 2026,
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "authors": [
+        "Hiroki Takabatake",
+        "Niken Prasasti",
+        "A. Kuwae",
+        "Toshihiko Iuchi",
+        "H. Ohwada"
+      ],
+      "citation_count": 0,
+      "url": "https://www.semanticscholar.org/paper/52cbcb88d6d9fd40fb49be063905cd7c586d8c43"
+    },
+    {
+      "paper_id": "3e2b73f952d97e36399afac2a0dc5e6429419b96",
+      "title": "BioRAGent: A Retrieval-Augmented Generation System for Showcasing Generative Query Expansion and Domain-Specific Search for Scientific Q&A",
+      "abstract": "We present BioRAGent, an interactive web-based retrieval-augmented generation (RAG) system for biomedical question answering. The system uses large language models (LLMs) for query expansion, snippet extraction, and answer generation while maintaining transparency through citation links to the source documents and displaying generated queries for further editing. Building on our successful participation in the BioASQ 2024 challenge, we demonstrate how few-shot learning with LLMs can be effectively applied for a professional search setting. The system supports both direct short paragraph style responses and responses with inline citations. Our demo is available online, and the source code is publicly accessible through GitHub.",
+      "year": 2024,
+      "venue": "arXiv.org",
+      "authors": [
+        "Samy Ateia",
+        "U. Kruschwitz"
+      ],
+      "citation_count": 8,
+      "url": "https://www.semanticscholar.org/paper/3e2b73f952d97e36399afac2a0dc5e6429419b96"
+    },
+    {
+      "paper_id": "83939671534dc3d374c9bc4e3e03b5ec2c7ba301",
+      "title": "Improving large language model applications in biomedicine with retrieval-augmented generation: a systematic review, meta-analysis, and clinical development guidelines",
+      "abstract": "Abstract Objective The objectives of this study are to synthesize findings from recent research of retrieval-augmented generation (RAG) and large language models (LLMs) in biomedicine and provide clinical development guidelines to improve effectiveness. Materials and Methods We conducted a systematic literature review and a meta-analysis. The report was created in adherence to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 analysis. Searches were performed in 3 databases (PubMed, Embase, PsycINFO) using terms related to “retrieval augmented generation” and “large language model,” for articles published in 2023 and 2024. We selected studies that compared baseline LLM performance with RAG performance. We developed a random-effect meta-analysis model, using odds ratio as the effect size. Results Among 335 studies, 20 were included in this literature review. The pooled effect size was 1.35, with a 95% confidence interval of 1.19-1.53, indicating a statistically significant effect (P = .001). We reported clinical tasks, baseline LLMs, retrieval sources and strategies, as well as evaluation methods. Discussion Building on our literature review, we developed Guidelines for Unified Implementation and Development of Enhanced LLM Applications with RAG in Clinical Settings to inform clinical applications using RAG. Conclusion Overall, RAG implementation showed a 1.35 odds ratio increase in performance compared to baseline LLMs. Future research should focus on (1) system-level enhancement: the combination of RAG and agent, (2) knowledge-level enhancement: deep integration of knowledge into LLM, and (3) integration-level enhancement: integrating RAG systems within electronic health records.",
+      "year": 2025,
+      "venue": "J. Am. Medical Informatics Assoc.",
+      "authors": [
+        "Siru Liu",
+        "Allison B. McCoy",
+        "Adam Wright"
+      ],
+      "citation_count": 119,
+      "url": "https://www.semanticscholar.org/paper/83939671534dc3d374c9bc4e3e03b5ec2c7ba301"
+    },
+    {
+      "paper_id": "c1e3fe3a8802f593b2c6f899a9528032c8e2078c",
+      "title": "MuaLLM: A Multimodal Large Language Model Agent for Circuit Design Assistance with Hybrid Contextual Retrieval-Augmented Generation",
+      "abstract": "Conducting a comprehensive literature review is crucial for advancing circuit design methodologies. However, the rapid influx of state-of-the-art research, inconsistent data representation, and the complexity of optimizing circuit design objectives (e.g. power consumption) make this task significantly challenging. Traditional manual search methods are inefficient, time-consuming, and lack the reasoning capabilities required for synthesizing complex circuits. In this paper, we propose MuaLLM, an open-source multimodal Large Language Model (LLM) agent for circuit design assistance that integrates a hybrid Retrieval-Augmented Generation (RAG) framework with an adaptive vector database of circuit design research papers. Unlike conventional LLMs, the MuaLLM agent employs a Reason + Act (ReAct) workflow for iterative reasoning, goal-setting, and multi-step information retrieval. It functions as a question-answering design assistant, capable of interpreting complex queries and providing reasoned responses grounded in circuit literature. Its multimodal capabilities enable processing of both textual and visual data, facilitating more efficient and comprehensive analysis. The system dynamically adapts using intelligent search tools, automated document retrieval from the internet, and real-time database updates. Unlike conventional approaches constrained by model context limits, MuaLLM decouples retrieval from inference, enabling scalable reasoning over arbitrarily large corpora. At the maximum context length supported by standard LLMs, MuaLLM remains up to 10x less costly and 1.6x faster while maintaining the same accuracy. This allows rapid, no-human-in-the-loop database generation, overcoming the bottleneck of simulation-based dataset creation for circuits. To evaluate MuaLLM, we introduce two custom benchmarks: RAG-250, targeting retrieval and citation performance, and Reasoning-100 (Reas-100), focused on multistep reasoning in circuit design. MuaLLM achieves $\\mathbf{9 0. 1 \\%}$ recall on RAG-250, highlighting strong multimodal retrieval and citation accuracy. On Reas-100, it reaches 86.8% accuracy, demonstrating robust reasoning capabilities on complex design queries.",
+      "year": 2025,
+      "venue": "Asia and South Pacific Design Automation Conference",
+      "authors": [
+        "Pravallika Abbineni",
+        "Saoud Aldowaish",
+        "Colin Liechty",
+        "Soroosh Noorzad",
+        "Ali Ghazizadeh",
+        "Morteza Fayazi"
+      ],
+      "citation_count": 4,
+      "url": "https://www.semanticscholar.org/paper/c1e3fe3a8802f593b2c6f899a9528032c8e2078c"
+    },
+    {
+      "paper_id": "f0d3678eb6431bea5e6a940cc417bd2388c0cf07",
+      "title": "PICOs-RAG: PICO-supported Query Rewriting for Retrieval-Augmented Generation in Evidence-Based Medicine",
+      "abstract": "Evidence-based medicine (EBM) research has always been of paramount importance. It is important to find appropriate medical theoretical support for the needs from physicians or patients to reduce the occurrence of medical accidents. This process is often carried out by human querying relevant literature databases, which lacks objectivity and efficiency. Therefore, researchers utilize retrieval-augmented generation (RAG) to search for evidence and generate responses automatically. However, current RAG methods struggle to handle complex queries in real-world clinical scenarios. For example, when queries lack certain information or use imprecise language, the model may retrieve irrelevant evidence and generate unhelpful answers. To address this issue, we present the PICOs-RAG to expand the user queries into a better format. Our method can expand and normalize the queries into professional ones and use the PICO format, a search strategy tool present in EBM, to extract the most important information used for retrieval. This approach significantly enhances retrieval efficiency and relevance, resulting in up to an 8.8\\% improvement compared to the baseline evaluated by our method. Thereby the PICOs-RAG improves the performance of the large language models into a helpful and reliable medical assistant in EBM.",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "authors": [
+        "Mengzhou Sun",
+        "Sendong Zhao",
+        "Jianyu Chen",
+        "Bin Qin"
+      ],
+      "citation_count": 1,
+      "url": "https://www.semanticscholar.org/paper/f0d3678eb6431bea5e6a940cc417bd2388c0cf07"
+    },
+    {
+      "paper_id": "4cac822f1ef45d17b3acfb5481a0da735884d65f",
+      "title": "Role of Large Language Models and Retrieval-Augmented Generation for Accelerating Crystalline Material Discovery: A Systematic Review",
+      "abstract": "Large language models (LLMs) have emerged as powerful tools for knowledge-intensive tasks across domains. In materials science, to find novel materials for various energy efficient devices for various real-world applications, requires several time and cost expensive simulations and experiments. In order to tune down the uncharted material search space, minimizing the experimental cost, LLMs can play a bigger role to first provide an accelerated search of promising known material candidates. Furthermore, the integration of LLMs with domain-specific information via retrieval-augmented generation (RAG) is poised to revolutionize how researchers predict materials structures, analyze defects, discover novel compounds, and extract knowledge from literature and databases. In motivation to the potentials of LLMs and RAG in accelerating material discovery, this paper presents a broad and systematic review to examine the recent advancements in applying LLMs and RAG to key materials science problems. We survey state-of-the-art developments in crystal structure prediction, defect analysis, materials discovery, literature mining, database integration, and multi-modal retrieval, highlighting how combining LLMs with external knowledge sources enables new capabilities. We discuss the performance, limitations, and implications of these approaches, and outline future directions for leveraging LLMs to accelerate materials research and discovery for advancement in technologies in the area of electronics, optics, biomedical, and energy storage.",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "authors": [
+        "Agada Joseph Oche",
+        "Arpan Biswas"
+      ],
+      "citation_count": 1,
+      "url": "https://www.semanticscholar.org/paper/4cac822f1ef45d17b3acfb5481a0da735884d65f"
+    },
+    {
+      "paper_id": "db0181e90eea128af70c565ff6d4d6c0026ef557",
+      "title": "The potential of artificial intelligence based on Retrieval-Augmented Generation (RAG) architecture in designing English grammar teaching materials (the case of Google NotebookLM)",
+      "abstract": "The research aims to theoretically substantiate and empirically verify the potential of the Google NotebookLM platform for developing English grammar teaching materials. The scientific novelty of the work lies in the fact that it is the first attempt in Russian scholarly literature to analyze Google NotebookLM as a tool for the controlled generation of foreign language teaching materials, ensuring methodological control over sources and eliminating factual errors. The article describes the process of creating “full-cycle” grammar learning modules – ranging from normative explanations to multimodal formats, such as infographics, mind maps, and audio podcasts. The proposed methodology for using Google NotebookLM is designed to optimize teacher workload and improve the quality of teaching materials through didactic consistency and a strict reliance on authoritative normative sources.",
+      "year": 2026,
+      "venue": "Pedagogy. Theory &amp; Practice",
+      "authors": [
+        "P. R. Kozdrin"
+      ],
+      "citation_count": 0,
+      "url": "https://www.semanticscholar.org/paper/db0181e90eea128af70c565ff6d4d6c0026ef557"
+    },
+    {
+      "paper_id": "c61641e8b6f8695428a603bb1153f6f654bf21ef",
+      "title": "A Knowledge Graph-based Retrieval-Augmented Generation Framework for Algorithm Selection in the Facility Layout Problem",
+      "abstract": "Selecting a solution algorithm for the Facility Layout Problem (FLP), an NP-hard optimization problem with multiobjective trade-off, is a complex task that requires deep expert knowledge. The performance of a given algorithm depends on the specific characteristics of the problem, such as the number of facilities, objectives, and constraints. This creates a need for a data-driven recommendation method to guide algorithm selection in automated design systems. This paper introduces a new recommendation method to make this expertise accessible, based on a Knowledge Graph-Based Retrieval-Augmented Generation (KG-RAG) framework. In this framework, a domain-specific knowledge graph (KG) is constructed from the literature. The method then employs a multifaceted retrieval mechanism to gather relevant evidence from this KG using three distinct approaches: precise graph-based search, flexible vector-based search, and cluster-based high-level search. The retrieved evidence is utilized by a Large Language Model (LLM) to generate algorithm recommendations based on data-driven reasoning. This KG-RAG framework is tested on a use case consisting of six problems comprising of complex multi-objective and multi-constraint FLP case. The results are compared with the Gemini 1.5 Flash chatbot. The results show that KG-RAG achieves an average reasoning score of 4.7 out of 5 compared to 3.3 for the baseline chatbot.",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "authors": [
+        "S. NikhilN",
+        "Amol Joshi",
+        "Bilal Muhammed",
+        "Soban Babu"
+      ],
+      "citation_count": 0,
+      "url": "https://www.semanticscholar.org/paper/c61641e8b6f8695428a603bb1153f6f654bf21ef"
+    }
+  ],
+  "coverage_matrix": [
+    [
+      0.8,
+      0.6,
+      1.0,
+      0.6,
+      0.3,
+      0.5
+    ],
+    [
+      0.6,
+      0.6,
+      1.0,
+      0.3,
+      0.3,
+      0.5
+    ],
+    [
+      0.8,
+      0.6,
+      1.0,
+      0.6,
+      0.8,
+      0.8
+    ],
+    [
+      0.0,
+      0.0,
+      0.8,
+      0.0,
+      0.0,
+      0.6
+    ],
+    [
+      0.0,
+      0.6,
+      0.8,
+      0.0,
+      0.0,
+      0.6
+    ],
+    [
+      0.6,
+      0.6,
+      1.0,
+      0.3,
+      0.6,
+      0.5
+    ],
+    [
+      0.0,
+      0.3,
+      0.8,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.8,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.6,
+      0.6,
+      1.0,
+      0.3,
+      0.3,
+      0.6
+    ],
+    [
+      0.6,
+      0.6,
+      1.0,
+      0.6,
+      0.3,
+      0.3
+    ],
+    [
+      0.0,
+      0.0,
+      0.8,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.6,
+      0.6,
+      1.0,
+      0.3,
+      0.6,
+      0.8
+    ],
+    [
+      0.6,
+      0.6,
+      0.8,
+      0.3,
+      0.6,
+      0.5
+    ],
+    [
+      0.6,
+      0.6,
+      1.0,
+      0.3,
+      0.6,
+      0.8
+    ],
+    [
+      0.0,
+      0.0,
+      0.6,
+      0.0,
+      0.0,
+      0.3
+    ],
+    [
+      0.0,
+      0.6,
+      0.8,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.6,
+      0.6,
+      0.8,
+      0.0,
+      0.0,
+      0.3
+    ],
+    [
+      0.0,
+      0.6,
+      0.8,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.6,
+      0.8,
+      1.0,
+      0.6,
+      0.3,
+      0.5
+    ],
+    [
+      0.0,
+      0.6,
+      1.0,
+      0.0,
+      0.0,
+      0.3
+    ],
+    [
+      0.3,
+      0.6,
+      0.8,
+      0.3,
+      0.6,
+      0.5
+    ],
+    [
+      0.6,
+      0.8,
+      1.0,
+      0.0,
+      0.0,
+      0.6
+    ],
+    [
+      0.6,
+      0.6,
+      0.8,
+      0.6,
+      0.3,
+      0.6
+    ],
+    [
+      0.0,
+      0.0,
+      0.6,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.6,
+      0.8,
+      0.0,
+      0.0,
+      0.3
+    ]
+  ],
+  "selected_papers": [
+    {
+      "paper": {
+        "paper_id": "db0530a6dc2d3c0fb66a7f597bc932af71518413",
+        "title": "HySemRAG: A Hybrid Semantic Retrieval-Augmented Generation Framework for Automated Literature Synthesis and Methodological Gap Analysis",
+        "abstract": "We present HySemRAG, a framework that combines Extract, Transform, Load (ETL) pipelines with Retrieval-Augmented Generation (RAG) to automate large-scale literature synthesis and identify methodological research gaps. The system addresses limitations in existing RAG architectures through a multi-layered approach: hybrid retrieval combining semantic search, keyword filtering, and knowledge graph traversal; an agentic self-correction framework with iterative quality assurance; and post-hoc citation verification ensuring complete traceability. Our implementation processes scholarly literature through eight integrated stages: multi-source metadata acquisition, asynchronous PDF retrieval, custom document layout analysis using modified Docling architecture, bibliographic management, LLM-based field extraction, topic modeling, semantic unification, and knowledge graph construction. The system creates dual data products - a Neo4j knowledge graph enabling complex relationship queries and Qdrant vector collections supporting semantic search - serving as foundational infrastructure for verifiable information synthesis. Evaluation across 643 observations from 60 testing sessions demonstrates structured field extraction achieving 35.1% higher semantic similarity scores (0.655 $\\pm$ 0.178) compared to PDF chunking approaches (0.485 $\\pm$ 0.204, p<0.000001). The agentic quality assurance mechanism achieves 68.3% single-pass success rates with 99.0% citation accuracy in validated responses. Applied to geospatial epidemiology literature on ozone exposure and cardiovascular disease, the system identifies methodological trends and research gaps, demonstrating broad applicability across scientific domains for accelerating evidence synthesis and discovery.",
+        "year": 2025,
+        "venue": "arXiv.org",
+        "authors": [
+          "Alejandro Godinez"
+        ],
+        "citation_count": 2,
+        "url": "https://www.semanticscholar.org/paper/db0530a6dc2d3c0fb66a7f597bc932af71518413"
+      },
+      "covered_needs": [
+        "Scholarly search and academic paper retrieval systems",
+        "Retrieval augmented generation over scientific or academic papers",
+        "Claim verification and factuality evaluation for literature synthesis",
+        "Limitations, failure modes, and evaluation challenges of academic knowledge agents"
+      ],
+      "coverage_scores": [
+        0.8,
+        0.6,
+        1.0,
+        0.6,
+        0.8,
+        0.8
+      ],
+      "gain": 4.475588235294118
+    },
+    {
+      "paper": {
+        "paper_id": "3e2b73f952d97e36399afac2a0dc5e6429419b96",
+        "title": "BioRAGent: A Retrieval-Augmented Generation System for Showcasing Generative Query Expansion and Domain-Specific Search for Scientific Q&A",
+        "abstract": "We present BioRAGent, an interactive web-based retrieval-augmented generation (RAG) system for biomedical question answering. The system uses large language models (LLMs) for query expansion, snippet extraction, and answer generation while maintaining transparency through citation links to the source documents and displaying generated queries for further editing. Building on our successful participation in the BioASQ 2024 challenge, we demonstrate how few-shot learning with LLMs can be effectively applied for a professional search setting. The system supports both direct short paragraph style responses and responses with inline citations. Our demo is available online, and the source code is publicly accessible through GitHub.",
+        "year": 2024,
+        "venue": "arXiv.org",
+        "authors": [
+          "Samy Ateia",
+          "U. Kruschwitz"
+        ],
+        "citation_count": 8,
+        "url": "https://www.semanticscholar.org/paper/3e2b73f952d97e36399afac2a0dc5e6429419b96"
+      },
+      "covered_needs": [
+        "Query understanding, query reformulation, and query expansion for scholarly search",
+        "Retrieval augmented generation over scientific or academic papers"
+      ],
+      "coverage_scores": [
+        0.6,
+        0.8,
+        1.0,
+        0.6,
+        0.3,
+        0.5
+      ],
+      "gain": 1.0373529411764706
+    }
+  ]
+}

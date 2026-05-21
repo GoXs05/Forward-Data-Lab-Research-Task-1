@@ -1,0 +1,1 @@
+python litmap_cli.py --query "What methods do automatic knowledge agents use to retrieve, verify, and synthesize academic literature, and what are their limitations?" --papers 25 --coverage-threshold 0.8

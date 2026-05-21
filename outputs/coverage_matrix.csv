@@ -1,0 +1,26 @@
+title,Scholarly search and academic paper retrieval systems,"Query understanding, query reformulation, and query expansion for scholarly search",Retrieval augmented generation over scientific or academic papers,"Citation grounding, attribution, and evidence-based generation",Claim verification and factuality evaluation for literature synthesis,"Limitations, failure modes, and evaluation challenges of academic knowledge agents"
+Introducing ORKG ASK: An AI-Driven Scholarly Literature Search and Exploration System Taking a Neuro-Symbolic Approach,0.800,0.600,1.000,0.600,0.300,0.500
+NANOGPT: A Query-Driven Large Language Model Retrieval-Augmented Generation System for Nanotechnology Research,0.600,0.600,1.000,0.300,0.300,0.500
+HySemRAG: A Hybrid Semantic Retrieval-Augmented Generation Framework for Automated Literature Synthesis and Methodological Gap Analysis,0.800,0.600,1.000,0.600,0.800,0.800
+Enhancing medical AI with retrieval-augmented generation: A mini narrative review,0.000,0.000,0.800,0.000,0.000,0.600
+Benchmarking Retrieval-Augmented Generation for Chemistry,0.000,0.600,0.800,0.000,0.000,0.600
+Nanostructured Material Design via a Retrieval-Augmented Generation (RAG) Approach: Bridging Laboratory Practice and Scientific Literature,0.600,0.600,1.000,0.300,0.600,0.500
+Retrieval augmented generation for building datasets from scientific literature,0.000,0.300,0.800,0.000,0.000,0.000
+"Bridging AI and Healthcare: A Scoping Review of Retrieval-Augmented Generation - Ethics, Bias, Transparency, Improvements, and Applications",0.000,0.000,0.800,0.000,0.000,0.000
+Improving Retrieval-Augmented Generation for Medical Literature: A Case Study on Pertussis Research,0.600,0.600,1.000,0.300,0.300,0.600
+Accelerating Causal Network Discovery of Alzheimer's Disease Biomarkers via Scientific Literature-Based Retrieval Augmented Generation,0.600,0.600,1.000,0.600,0.300,0.300
+Retrieval Augmented Generation Approach for Developing Indonesian Local Wisdom Disaster Early Warning System,0.000,0.000,0.800,0.000,0.000,0.000
+HiPerRAG: High-Performance Retrieval Augmented Generation for Scientific Insights,0.600,0.600,1.000,0.300,0.600,0.800
+Automating Bibliometric Analysis with Sentence Transformers and Retrieval-Augmented Generation (RAG): A Pilot Study in Semantic and Contextual Search for Customized Literature Characterization for High-Impact Urban Research,0.600,0.600,0.800,0.300,0.600,0.500
+Enhancing Scientific Literature Chatbots with Retrieval-Augmented Generation: A Performance Evaluation of Vector and Graph-Based Systems,0.600,0.600,1.000,0.300,0.600,0.800
+The Role of Cloud-Based Vector Databases and Retrieval Augmented Generation (RAG) for Generative AI in Financial Markets Analysis,0.000,0.000,0.600,0.000,0.000,0.300
+BioRAGent: A Retrieval-Augmented Generation System for Showcasing Generative Query Expansion and Domain-Specific Search for Scientific Q&A,0.000,0.600,0.800,0.000,0.000,0.000
+Designing Prompts and Creating Cleaned Scientific Text for Retrieval Augmented Generation for More Precise Responses from Generative Large Language Models,0.600,0.600,0.800,0.000,0.000,0.300
+Domain-Specific Retrieval for Retrieval-Augmented Generation: A Case Study on Pertussis Research (Student Abstract),0.000,0.600,0.800,0.000,0.000,0.000
+BioRAGent: A Retrieval-Augmented Generation System for Showcasing Generative Query Expansion and Domain-Specific Search for Scientific Q&A,0.600,0.800,1.000,0.600,0.300,0.500
+"Improving large language model applications in biomedicine with retrieval-augmented generation: a systematic review, meta-analysis, and clinical development guidelines",0.000,0.600,1.000,0.000,0.000,0.300
+MuaLLM: A Multimodal Large Language Model Agent for Circuit Design Assistance with Hybrid Contextual Retrieval-Augmented Generation,0.300,0.600,0.800,0.300,0.600,0.500
+PICOs-RAG: PICO-supported Query Rewriting for Retrieval-Augmented Generation in Evidence-Based Medicine,0.600,0.800,1.000,0.000,0.000,0.600
+Role of Large Language Models and Retrieval-Augmented Generation for Accelerating Crystalline Material Discovery: A Systematic Review,0.600,0.600,0.800,0.600,0.300,0.600
+The potential of artificial intelligence based on Retrieval-Augmented Generation (RAG) architecture in designing English grammar teaching materials (the case of Google NotebookLM),0.000,0.000,0.600,0.000,0.000,0.000
+A Knowledge Graph-based Retrieval-Augmented Generation Framework for Algorithm Selection in the Facility Layout Problem,0.000,0.600,0.800,0.000,0.000,0.300
